@@ -1,2 +1,2 @@
-# BEGINNERSAMPLE1
-Sample1
+# BEGINNERSAAll
+All are sample
